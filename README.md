@@ -130,3 +130,4 @@ jobs:
 - [Comandos de fluxo de trabalho para o GitHub Actions](https://docs.github.com/pt/actions/reference/workflows-and-actions/workflow-commands)
 - [Introduction to GitHub Packages](https://docs.github.com/en/packages/learn-github-packages/introduction-to-github-packages)
 - [Composite](https://docs.github.com/pt/actions/tutorials/create-actions/create-a-composite-action)
+- [Criar e Testar Código](https://docs.github.com/pt/actions/tutorials/build-and-test-code)
