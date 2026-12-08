@@ -1,4 +1,4 @@
-import { soma } from '..index.js';
+import { soma } from '../index.js';
 
 describe('Função soma()', () => {
     
