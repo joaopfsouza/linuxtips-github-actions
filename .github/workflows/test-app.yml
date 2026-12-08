@@ -13,6 +13,7 @@ jobs:
         working-directory: app/src/
     runs-on: ubuntu-latest
     stategy:
+      fail-fast: false
       matrix:
         node: [16.x, 18.x, 20.x, 22.x]
     name: Tests on Node ${{ matrix.node }}
