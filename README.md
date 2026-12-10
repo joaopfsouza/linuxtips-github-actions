@@ -116,6 +116,11 @@ jobs:
 
 ## Issues
 
+
+## Status
+
+Status Test: [![Test App](https://github.com/joaopfsouza/linuxtips-github-actions/actions/workflows/test-app.yml/badge.svg)](https://github.com/joaopfsouza/linuxtips-github-actions/actions/workflows/test-app.yml)
+
 ## Referências
 
 - [runner-images](https://github.com/actions/runner-images)
