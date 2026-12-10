@@ -121,6 +121,8 @@ jobs:
 
 Status Test: [![Test App](https://github.com/joaopfsouza/linuxtips-github-actions/actions/workflows/test-app.yml/badge.svg)](https://github.com/joaopfsouza/linuxtips-github-actions/actions/workflows/test-app.yml)
 
+Status Cache: [![Cache](https://github.com/joaopfsouza/linuxtips-github-actions/actions/workflows/cache.yml/badge.svg)](https://github.com/joaopfsouza/linuxtips-github-actions/actions/workflows/cache.yml)
+
 ## Referências
 
 - [runner-images](https://github.com/actions/runner-images)
